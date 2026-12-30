@@ -1,0 +1,15 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+  name: roboshop-dev
+  region: us-east-1
+  
+accessConfig:
+  bootstrapClusterCreatorAdminPermissions: false 
+  authenticationMode: API_AND_CONFIG_MAP
+  accessEntries:
+    # IAM role
+    - principalARN: arn:aws:iam::651146011606:role/roboshop-eks-role
+      type: STANDARD
+      kubernetesGroups: 
+      - roboshop-trainee
