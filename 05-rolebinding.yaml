@@ -1,0 +1,18 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: roboshop-pod-reader
+  namespace: roboshop
+subjects:
+# you can specify more than one subjects
+- kind: user
+  name: ramesh
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  # roleRef specifies the binding to a role/ cluster role
+  kind: Role # must be either Role/ClusterRole
+  name: roboshop-pod-reader # should match to the name of the desired role/clusterole tobe mapped
+  apiGroup: rbac.authorization.k8s.io
+
+
+
