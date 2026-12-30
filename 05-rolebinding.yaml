@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
 subjects:
 # you can specify more than one subjects
-- kind: user
+- kind: User
   name: ramesh
   apiGroup: rbac.authorization.k8s.io
 roleRef:
