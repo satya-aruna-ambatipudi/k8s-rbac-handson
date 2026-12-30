@@ -3,7 +3,6 @@ kind: ClusterConfig
 metadata:
   name: roboshop-dev
   region: us-east-1
-  namespace: roboshop
 accessConfig:
   bootstrapClusterCreatorAdminPermissions: false 
   authenticationMode: API_AND_CONFIG_MAP
