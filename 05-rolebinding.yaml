@@ -14,19 +14,19 @@ roleRef:
   name: roboshop-pod-reader # should match to the name of the desired role/clusterole tobe mapped
   apiGroup: rbac.authorization.k8s.io
 ---
-# apiVersion: rbac.authorization.k8s.io/v1
-# kind: RoleBinding
-# metadata:
-#   name: roboshop-trainee
-#   namespace: roboshop
-# subjects:
-# # you can specify more than one subjects
-# - kind: Group
-#   name: roboshop-trainee
-#   apiGroup: rbac.authorization.k8s.io
-# roleRef:
-#   # roleRef specifies the binding to a role/ cluster role
-#   kind: Role 
-#   # must be either Role/ClusterRole
-#   name: roboshop-trainee # should match to the name of the desired role/clusterole tobe mapped
-#   apiGroup: rbac.authorization.k8s.io
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: roboshop-trainee
+  namespace: roboshop
+subjects:
+# you can specify more than one subjects
+- kind: Group
+  name: roboshop-trainee
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  # roleRef specifies the binding to a role/ cluster role
+  kind: Role 
+  # must be either Role/ClusterRole
+  name: roboshop-trainee # should match to the name of the desired role/clusterole tobe mapped
+  apiGroup: rbac.authorization.k8s.io
