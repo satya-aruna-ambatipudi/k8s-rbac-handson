@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: aws-cli-test
+  namespace: roboshop
+spec:
+  serviceAccountName: roboshop-mysql-secret-reader
+  containers:
+  - name: aws-cli
+    image: public.ecr.aws/aws-cli/aws-cli:latest
+    command: ["sts", "get-caller-identity"]
+  restartPolicy: Never
